@@ -11,9 +11,9 @@ Works out of the box with **JEI**, **REI**, and **EMI**, and includes built-in o
 | Minecraft Version | NeoForge | Forge | Fabric | Quilt |
 | :--- | :---: | :---: | :---: | :---: |
 | **1.21.1** | ✅ | — | ✅ | ✅ |
-| **1.20.1** | — | ✅ | ✅ | ✅ |
-| **1.19.2** | — | ✅ | ✅ | ✅ |
-| **1.18.2** | — | ✅ | ✅ | ✅ |
+| **1.20.1** | N/A | ✅ | ✅ | ✅ |
+| **1.19.2** | N/A | ✅ | ✅ | ✅ |
+| **1.18.2** | N/A | ✅ | ✅ | ✅ |
 
 ---
 
