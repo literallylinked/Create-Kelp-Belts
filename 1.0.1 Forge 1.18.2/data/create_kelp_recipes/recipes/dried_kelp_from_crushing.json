@@ -1,0 +1,22 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "minecraft:hay_block"
+    }
+  ],
+  "processing_time": 150,
+  "results": [
+    {
+      "item": "minecraft:dried_kelp",
+      "count": 4
+    },
+    {
+      "item": "minecraft:dried_kelp",
+      "count": 2,
+      "chance": 0.25
+    }
+  ]
+}
+
+
