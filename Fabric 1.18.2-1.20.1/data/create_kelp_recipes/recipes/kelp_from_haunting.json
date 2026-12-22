@@ -1,0 +1,17 @@
+﻿{
+  "type": "create:haunting",
+  "ingredients": [
+    {
+      "item": "minecraft:sugar_cane"
+    }
+  ],
+  "results": [
+    {
+      "item": "minecraft:kelp",
+      "count": 2
+    }
+  ]
+}
+
+
+

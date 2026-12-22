@@ -1,0 +1,15 @@
+﻿{
+  "type": "create:pressing",
+  "ingredients": [
+    {
+      "item": "minecraft:moss_carpet"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:dried_kelp",
+      "count": 1
+    }
+  ]
+}
+

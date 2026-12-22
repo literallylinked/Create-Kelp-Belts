@@ -1,0 +1,11 @@
+﻿{
+  "schemaVersion": 1,
+  "id": "create_kelp_recipes",
+  "version": "1.0.0",
+  "name": "Create: Kelp & Belts",
+  "description": "Adds multiple crafting and Create machine recipes for Kelp, Dried Kelp, and Mechanical Belts.",
+  "license": "MIT",
+  "environment": "*",
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.1", "create": "*" },
+  "suggests": { "farmersdelight": "*" }
+}

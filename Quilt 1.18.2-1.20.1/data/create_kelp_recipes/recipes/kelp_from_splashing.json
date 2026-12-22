@@ -1,0 +1,17 @@
+﻿{
+  "type": "create:splashing",
+  "ingredients": [
+    {
+      "item": "minecraft:vine"
+    }
+  ],
+  "results": [
+    {
+      "item": "minecraft:kelp",
+      "count": 2
+    }
+  ]
+}
+
+
+
