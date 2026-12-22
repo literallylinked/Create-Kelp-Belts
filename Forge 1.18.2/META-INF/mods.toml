@@ -1,0 +1,39 @@
+﻿modLoader="lowcodefml"
+loaderVersion="[40,)"
+license="MIT"
+
+[[mods]]
+modId="create_kelp_recipes"
+version="1.0.0"
+displayName="Create: Kelp & Belts"
+description='''
+Adds multiple crafting and Create machine recipes for Kelp, Dried Kelp, and Mechanical Belts.
+'''
+
+[[dependencies.create_kelp_recipes]]
+    modId="forge"
+    mandatory=true
+    versionRange="[40.2,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.create_kelp_recipes]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.18.2,1.19)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.create_kelp_recipes]]
+    modId="create"
+    mandatory=true
+    versionRange="[0.5.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.create_kelp_recipes]]
+    modId="farmersdelight"
+    mandatory=false
+    versionRange="[1.1,)"
+    ordering="AFTER"
+    side="BOTH"
