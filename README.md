@@ -68,5 +68,16 @@ Works out of the box with **JEI**, **REI**, and **EMI**, and includes built-in o
 
 ---
 
+## Changelog
+
+### v1.0.1
+- **Sequenced Assembly Belt Line:** Added a 3-step Sequenced Assembly recipe (**Mechanical Saw -> Mechanical Press -> Deployer with Andesite Alloy**, 2 loops) that converts `1x Dried Kelp Block` into `6x Mechanical Belt`.
+- **Multi-Loader Parity:** Updated all NeoForge, Forge, Fabric, and Quilt builds (`1.18.2` – `1.21.1`) with full **JEI**, **REI**, and **EMI** recipe viewer support.
+
+### v1.0.0
+- **Initial Release:** Added 21 crafting and Create machine recipes for **Kelp**, **Dried Kelp**, and **Mechanical Belts**, plus optional **Farmer's Delight** integration across Minecraft `1.18.2` – `1.21.1`.
+
+---
+
 ## License
 This project is licensed under the **MIT License**.
