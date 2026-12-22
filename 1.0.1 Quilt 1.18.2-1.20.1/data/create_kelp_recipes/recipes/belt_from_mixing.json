@@ -1,0 +1,33 @@
+﻿{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "minecraft:dried_kelp"
+    },
+    {
+      "item": "minecraft:dried_kelp"
+    },
+    {
+      "item": "minecraft:dried_kelp"
+    },
+    {
+      "item": "minecraft:dried_kelp"
+    },
+    {
+      "item": "minecraft:slime_ball"
+    },
+    {
+      "fluid": "minecraft:lava",
+      "amount": 8100
+    }
+  ],
+  "results": [
+    {
+      "item": "create:belt_connector",
+      "count": 4
+    }
+  ]
+}
+
+
+

@@ -1,0 +1,23 @@
+﻿{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "item": "minecraft:moss_block"
+    }
+  ],
+  "processing_time": 100,
+  "results": [
+    {
+      "item": "minecraft:kelp",
+      "count": 2
+    },
+    {
+      "item": "minecraft:kelp",
+      "count": 1,
+      "chance": 0.5
+    }
+  ]
+}
+
+
+

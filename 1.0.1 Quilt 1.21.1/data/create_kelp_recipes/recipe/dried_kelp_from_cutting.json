@@ -1,0 +1,16 @@
+﻿{
+  "type": "create:cutting",
+  "ingredients": [
+    {
+      "item": "minecraft:bamboo_block"
+    }
+  ],
+  "processing_time": 50,
+  "results": [
+    {
+      "id": "minecraft:dried_kelp",
+      "count": 4
+    }
+  ]
+}
+
