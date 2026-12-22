@@ -62,8 +62,8 @@ Works out of the box with **JEI**, **REI**, and **EMI**, and includes built-in o
 ---
 
 ## Dependencies & Compatibility
-* **Required:** [Create](https://modrinth.com) (or [Create Fabric](https://modrinth.com) on Fabric/Quilt)
-* **Optional:** [Farmer's Delight](https://modrinth.com) *(bonus Straw and Canvas recipes load automatically when detected and are safely skipped if absent)*
+* **Required:** [Create](https://modrinth.com](https://modrinth.com/mod/create)) (or [Create Fabric](https://modrinth.com](https://modrinth.com/mod/create-fabric)) on Fabric/Quilt)
+* **Optional:** [Farmer's Delight](https://modrinth.com](https://modrinth.com/mod/farmers-delight)) *(bonus Straw and Canvas recipes load automatically when detected and are safely skipped if absent)*
 * **Recipe Viewers:** Fully compatible with **JEI**, **REI**, and **EMI**
 
 ---
